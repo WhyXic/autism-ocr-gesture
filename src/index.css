@@ -1,0 +1,59 @@
+:root {
+  font-family: "Avenir Next", "Nunito", "Trebuchet MS", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #183247;
+  background: #fffaf1;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --bg: #fffaf1;
+  --surface: #fffdf7;
+  --surface-2: #f8fbff;
+  --surface-3: #eef6ff;
+  --panel-bg: rgba(255, 255, 255, 0.82);
+  --panel-shadow: 0 18px 42px rgba(71, 103, 125, 0.14);
+  --border: rgba(76, 123, 153, 0.14);
+  --text-strong: #173246;
+  --text-soft: #5e7687;
+  --accent: #48b1f3;
+  --accent-strong: #1f7cb8;
+  --accent-soft: #d9f1ff;
+  --secondary: #5e7687;
+  --success: #2f8f63;
+  --warning: #a66a11;
+  --danger: #c24c4c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-bottom: 0;
+}
